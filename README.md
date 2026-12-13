@@ -26,7 +26,21 @@
 
 ---
 
-## 🛫 New in 2.7: Flight Protocol
+## 🌆 New in 3.0: Arcadium City
+
+- **A whole open city.** PLAY > SPECIAL > ARCADIUM CITY: a sunny coastal metropolis with a neon strip, beaches, wetlands, a port and suburbs. Walk it as your own pilot, in first or third person, and step into any shop.
+- **Cars, traffic and police.** Traffic lights, cars you can drive (radio, handbrake slides, crashes and fires), people who remember you, and wanted stars up to a police helicopter.
+- **Summon your mech.** Press M to launch any mech you own in a hangar cutscene, suit up and fly it over the streets.
+- **Story, chapter 1.** Earn the MECH LINK, take down the Rustking and become the city's new hero: STEEL PHANTOM.
+
+<sub>Arcadium City is in the Windows and Android apps. 3.0 can't play online with 2.9: update with <b>UPDATE NOW</b>.</sub>
+
+## 🦠 2.9: The Virus Update
+
+- **New Legendary mech Virus, The Infector.** Whatever it destroys gets back up as a glitching hacked copy that fights for it. Its Network Spread super stuns nearby enemies and overdrives its hacked mechs.
+- **Plain usernames.** Add a friend by just typing their name.
+
+## 🛫 2.7: Flight Protocol
 
 - **Mechs can fly.** PLAY > FLIGHT PROTOCOL: launch from a pad, fly through checkpoint rings, collect energy for boost, shoot drones and dodge hazards with your own mech.
 - **Four routes:** Cloudbreaker Route, Titan Canyon, Reactor Corridor and Orbital Ring.
