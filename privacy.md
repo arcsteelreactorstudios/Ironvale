@@ -7,7 +7,7 @@ permalink: /privacy/
 
 *Last updated: 25 October 2026*
 
-Ironvale is made by Arcsteel Reactor Studios. This page explains what the game stores, what it sends to online services, and why. It covers every version of Ironvale: Windows, Android, the browser version at ironvale.gmicrosystem.com/play and the version on CrazyGames.
+Ironvale is made by Arcsteel Reactor Studios. This page explains what the game stores, what it sends to online services, and why. It covers every version of Ironvale: Windows, Android, the browser version at ironvale.gmicrosystem.com/play and the version on Zoko Games.
 
 ## In short
 
@@ -26,11 +26,11 @@ Ironvale is made by Arcsteel Reactor Studios. This page explains what the game s
 
 Ironvale uses [Unity Gaming Services](https://unity.com/legal/game-player-and-app-user-privacy-policy) (by Unity Technologies) for its online features:
 
-- **Authentication:** every copy signs in with an anonymous player ID. If you create an account (not available on CrazyGames), your username and password are handled by Unity Authentication; we never see your password.
+- **Authentication:** every copy signs in with an anonymous player ID. If you create an account, your username and password are handled by Unity Authentication; we never see your password.
 - **Cloud Save:** a copy of your progress and your pilot name, so your progress can be restored.
 - **Friends:** your pilot name, your friend list, friend requests and whether you are online.
 - **Multiplayer:** when you play online, your pilot name, mech, loadout and match actions are shared with the other players in the room. Match traffic passes through Unity Relay, which, like any online service, processes your IP address to connect you.
-- **Chat** (not available on CrazyGames): messages you send in a room are delivered live to the players in that room. They are not stored on our servers.
+- **Chat**: messages you send in a room are delivered live to the players in that room. They are not stored on our servers.
 - **Service diagnostics:** Unity's services may send basic technical information (for example the device type and error reports) needed to run and fix them.
 
 ## Fair play
@@ -41,9 +41,9 @@ The game checks its own files and your save for tampering. If cheating is detect
 
 The game asks GitHub's servers for the current time, so timed rewards cannot be unlocked by changing your device's clock. On Windows and Android it also downloads updates from GitHub. GitHub receives your IP address for these requests; see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Playing on CrazyGames
+## Playing on Zoko Games
 
-When you play Ironvale on CrazyGames, CrazyGames runs the site and its SDK, and their [privacy policy](https://www.crazygames.com/privacy-policy) applies to what they collect. If you are signed in to CrazyGames, their Automatic Progress Save may back up the game's save to your CrazyGames account.
+When you play Ironvale on [Zoko Games](https://www.zokogames.com/game/ironvale), ZokoGames runs the site and its SDK, and their [privacy policy](https://www.zokogames.com/privacy) applies to what they collect.
 
 ## Children
 

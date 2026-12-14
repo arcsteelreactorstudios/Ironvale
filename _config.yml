@@ -26,5 +26,5 @@ defaults:
     values:
       sitemap: false
 
-# Every "Play" button opens the game on CrazyGames.
+# Every "Play" button opens the browser version. Also on Zoko Games: https://www.zokogames.com/game/ironvale
 play_url: https://ironvale.gmicrosystem.com/play/
