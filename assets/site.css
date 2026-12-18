@@ -1,3 +1,53 @@
+/* Chakra Petch + Inter, SIL Open Font License, self-hosted (latin subset) */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/chakrapetch-500.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/chakrapetch-600.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/chakrapetch-700.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/inter-400.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/inter-400.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/inter-400.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --bg: #0b0c10;
   --bg-alt: #111319;
@@ -207,7 +257,7 @@ kbd { display: inline-block; min-width: 26px; text-align: center; padding: 2px 7
 .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
 .footer-links a { color: var(--muted); text-decoration: none; font-size: 0.92rem; }
 .footer-links a:hover { color: var(--text); }
-.footer-legal { max-width: 1200px; margin: 28px auto 0; padding: 0 24px; color: #6b7183; font-size: 0.82rem; }
+.footer-legal { max-width: 1200px; margin: 28px auto 0; padding: 0 24px; color: #8b91a3; font-size: 0.82rem; }
 
 @media (max-width: 900px) {
   .news, .features, .platforms { grid-template-columns: 1fr 1fr; }
@@ -228,16 +278,16 @@ kbd { display: inline-block; min-width: 26px; text-align: center; padding: 2px 7
 /* Discord / YouTube / Fandom wiki: brand colours so they stand out from the other links */
 .nav-links a.social, .footer-links a.social { color: #fff; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 6px 14px; }
 .nav-links a.social.discord, .footer-links a.social.discord, .social-btn.discord { background: #5865f2; }
-.nav-links a.social.youtube, .footer-links a.social.youtube, .social-btn.youtube { background: #ff0033; }
+.nav-links a.social.youtube, .footer-links a.social.youtube, .social-btn.youtube { background: #d6002b; }
 .nav-links a.social.tiktok, .footer-links a.social.tiktok, .social-btn.tiktok { background: #111; box-shadow: inset 0 0 0 1px #25f4ee; }
 .nav-links a.social.instagram, .footer-links a.social.instagram, .social-btn.instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
 .community-card.tiktok { background: linear-gradient(135deg, #111, #2a2a2a); box-shadow: inset 0 0 0 1px #25f4ee; }
 .community-card.instagram { background: linear-gradient(135deg, #f58529, #dd2a7b 55%, #8134af); }
-.nav-links a.social.facebook, .footer-links a.social.facebook, .social-btn.facebook { background: #1877f2; }
+.nav-links a.social.facebook, .footer-links a.social.facebook, .social-btn.facebook { background: #1464d6; }
 .community-card.facebook { background: linear-gradient(135deg, #1877f2, #0b4fb3); }
 .hero-social a.facebook { color: #6aa8ff; }
 .hero-social a.tiktok { color: #25f4ee; } .hero-social a.instagram { color: #ff6fb1; }
-.nav-links a.social.fandom, .footer-links a.social.fandom, .social-btn.fandom { background: #fa005a; }
+.nav-links a.social.fandom, .footer-links a.social.fandom, .social-btn.fandom { background: #d1004b; }
 .nav-links a.social:hover, .footer-links a.social:hover, .social-btn:hover { filter: brightness(1.12); color: #fff; background-color: inherit; }
 .nav-links a.social.discord:hover { background: #5865f2; } .nav-links a.social.youtube:hover { background: #ff0033; } .nav-links a.social.fandom:hover { background: #fa005a; }
 .social-btn { color: #fff; border: 0; display: inline-flex; align-items: center; gap: 8px; }
@@ -262,3 +312,10 @@ kbd { display: inline-block; min-width: 26px; text-align: center; padding: 2px 7
   .nav-links a.social, .nav-links a.nav-gh { gap: 0; }
   .nav-links a.social span, .nav-links a.nav-gh span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+
+/* PageSpeed fixes: steady release pill, lightweight trailer */
+.pill { max-width: 100%; }
+#release-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.yt-lite { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000 center / cover no-repeat; }
+.yt-lite::after { content: ""; position: absolute; left: 50%; top: 50%; width: 72px; height: 50px; transform: translate(-50%, -50%); border-radius: 14px; background: #d6002b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 30px no-repeat; }
+.yt-lite:hover::after, .yt-lite:focus-visible::after { background-color: #ff0033; }

@@ -6,17 +6,16 @@
   <meta name="theme-color" content="#0b0c10">
   {% seo %}
   <link rel="icon" href="{{ '/media/icon.jpg' | relative_url }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="{{ '/assets/fonts/chakrapetch-700.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/inter-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% include head-custom.html %}
 </head>
 <body>
   <header class="nav" id="top">
     <div class="nav-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
-        <img src="{{ '/media/icon.jpg' | relative_url }}" alt="" width="32" height="32">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Ironvale home">
+        <img src="{{ '/media/icon-80.jpg' | relative_url }}" alt="" width="32" height="32">
         <span>IRONVALE</span>
       </a>
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
@@ -59,7 +58,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="{{ '/media/icon.jpg' | relative_url }}" alt="" width="40" height="40">
+        <img src="{{ '/media/icon-80.jpg' | relative_url }}" alt="" width="40" height="40">
         <div>
           <strong>Ironvale</strong>
           <span>Free mech arena game for Windows, Android and the browser.</span>

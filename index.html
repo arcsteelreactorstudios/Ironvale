@@ -7,7 +7,7 @@ layout: default
   <div class="hero-inner">
     <a class="pill" id="release-pill" href="{{ '/releases/' | relative_url }}">
       <span class="pill-tag">NEW</span>
-      <span id="release-text">2.1: shared Squad Cubes and Fusion fixes</span>
+      <span id="release-text">{{ site.data.releases[0].name | default: "See what's new" }}</span>
       <span aria-hidden="true">→</span>
     </a>
     <h1 class="hero-title">IRONVALE</h1>
@@ -34,7 +34,7 @@ layout: default
     <p class="eyebrow">Trailer</p>
     <h2>See Ironvale in action</h2>
     <div class="trailer">
-      <iframe src="https://www.youtube-nocookie.com/embed/mTdaQAekm7s?rel=0" title="Ironvale trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <button class="yt-lite" type="button" data-id="mTdaQAekm7s" aria-label="Play the Ironvale trailer" style="background-image:url(https://i.ytimg.com/vi/mTdaQAekm7s/hqdefault.jpg)"></button>
     </div>
     <p class="credit">Music: "Broken" by Karl Casey @ <a href="https://www.youtube.com/@WhiteBatAudio">White Bat Audio</a></p>
   </div>
@@ -109,8 +109,8 @@ layout: default
       </article>
     </div>
     <div class="feature-media">
-      <figure><img src="{{ '/media/fusion_burst.jpg' | relative_url }}" alt="Five mechs fuse into a titan" loading="lazy"><figcaption>Five picks dive in and fuse…</figcaption></figure>
-      <figure><img src="{{ '/media/fusion_battle.jpg' | relative_url }}" alt="Titan against titan" loading="lazy"><figcaption>…then titan fights titan, every weapon at once.</figcaption></figure>
+      <figure><img src="{{ '/media/fusion_burst.jpg' | relative_url }}" alt="Five mechs fuse into a titan" width="1280" height="720" loading="lazy"><figcaption>Five picks dive in and fuse…</figcaption></figure>
+      <figure><img src="{{ '/media/fusion_battle.jpg' | relative_url }}" alt="Titan against titan" width="1280" height="720" loading="lazy"><figcaption>…then titan fights titan, every weapon at once.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -163,7 +163,7 @@ layout: default
       {% assign shots = "lobby:Ragnarok, the Ultra Legendary worldsplitter|mega:Team battles with supers and mega mechs|aether:Aether, the Fifth Element|oblivion_super:Oblivion's Event Horizon|mechs:Collect, upgrade and gear up|forge_strike:Forged Rewards on the anvil|touch:Twin-stick touch controls|gauntlet:The Elemental Gauntlet|pve:PvE contracts in the foundry sectors" | split: "|" %}
       {% for s in shots %}{% assign p = s | split: ":" %}
       <a class="shot" href="{{ '/media/' | append: p[0] | append: '.jpg' | relative_url }}">
-        <img src="{{ '/media/' | append: p[0] | append: '.jpg' | relative_url }}" alt="{{ p[1] }}" loading="lazy">
+        <img src="{{ '/media/' | append: p[0] | append: '.jpg' | relative_url }}" alt="" width="1600" height="900" loading="lazy">
         <span>{{ p[1] }}</span>
       </a>
       {% endfor %}
@@ -193,7 +193,7 @@ layout: default
       </div>
     </div>
     <div class="itch-widget">
-      <iframe src="https://itch.io/embed/5229583?dark=true" width="552" height="167" frameborder="0" title="Ironvale on itch.io"><a href="https://arcsteel-reactor-studios.itch.io/ironvale">Ironvale by Arcsteel Reactor Studios</a></iframe>
+      <iframe src="https://itch.io/embed/5229583?dark=true" width="552" height="167" frameborder="0" loading="lazy" title="Ironvale on itch.io"><a href="https://arcsteel-reactor-studios.itch.io/ironvale">Ironvale by Arcsteel Reactor Studios</a></iframe>
     </div>
     <p class="note">Also on <a href="https://arcsteel-reactor-studios.itch.io/ironvale">itch.io</a>. Join the community on <a href="https://discord.gg/ENkeWjgYFD">Discord</a>, subscribe on <a href="https://www.youtube.com/@ArcsteelReactorStudios">YouTube</a>, follow on <a href="https://www.tiktok.com/@arcsteelreactorstudios">TikTok</a> <a href="https://www.instagram.com/arcsteelreactorstudios">Instagram</a> and <a href="https://www.facebook.com/profile.php?id=61596090762694">Facebook</a>, and look mechs up on the <a href="https://ironvale.fandom.com">wiki</a>. Business or personal questions: <a href="mailto:arcsteelreactorstudios@gmail.com">arcsteelreactorstudios@gmail.com</a>. Already playing? The game tells you when an update is out. Just press <strong>UPDATE NOW</strong>.</p>
   </div>
@@ -248,9 +248,19 @@ layout: default
       .then(function (r) {
         if (!r || !r.tag_name) return;
         var v = r.tag_name.replace(/^v/, '');
-        if (document.getElementById('release-text').textContent.indexOf(v) !== 0)
+        if (document.getElementById('release-text').textContent.indexOf(v) === -1)
           document.getElementById('release-text').textContent = 'Version ' + v + ' is out: see what changed';
       })
       .catch(function () {});
+    var yt = document.querySelector('.yt-lite');
+    if (yt) yt.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + yt.dataset.id + '?rel=0&autoplay=1';
+      f.title = 'Ironvale trailer';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      yt.replaceWith(f);
+    });
   })();
 </script>
