@@ -27,7 +27,18 @@
 
 ---
 
-## 🌆 New in 3.0: Arcadium City
+## ⛈️ New in 3.1: Season 3, Stormfront
+
+- **Two new places.** Brisamar, an island harbour town, and Kharavan, a walled desert town with a covered market, a citadel and something very large buried in the sand.
+- **One road joins all three cities.** Desert road, expressway, highway and the Meridian Bridge, with traffic and signs all the way.
+- **Get there your way.** Sail the Marisol, ride or drive the trains, take the Desert Bus, or fly. Three airports with check-in, security, departures and gates, and an airliner you can board or fly yourself.
+- **Story, chapter 3.** A storm wrecks the port and your family moves to the island. Find the storm mast and bring down the Stormcaller.
+- **Cars worth racing.** Eight new cars with real gears and nitro, three street races and a highway. The FALCATA V10 does 324 km/h.
+- **Climb inside your mech.** A cockpit in first person, a helicopter, a propeller plane, remodelled guns, a working phone and SAVE GAME anywhere.
+
+<sub>The cities are in the Windows and Android apps. 3.1 can't play online with 3.0: update with <b>UPDATE NOW</b>.</sub>
+
+## 🌆 3.0: Arcadium City
 
 - **A whole open city.** PLAY > SPECIAL > ARCADIUM CITY: a sunny coastal metropolis with a neon strip, beaches, wetlands, a port and suburbs. Walk it as your own pilot, in first or third person, and step into any shop.
 - **Cars, traffic and police.** Traffic lights, cars you can drive (radio, handbrake slides, crashes and fires), people who remember you, and wanted stars up to a police helicopter.
